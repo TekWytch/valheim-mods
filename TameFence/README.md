@@ -15,7 +15,8 @@ writes, nothing for the physics or the network to disagree about.
 1. Install **BepInEx 5.4.x** (x64) on the *server* if it is not already there. On a dedicated
    server, BepInEx goes in the server directory and the server is started with the supplied
    launcher.
-2. Drop `TameFence.dll` into `BepInEx/plugins/`.
+2. Download `TameFence.dll` from [Releases](https://github.com/TekWytch/valheim-mods/releases) —
+   or build it from source (see Building) — and drop it into `BepInEx/plugins/`.
 3. Start the world. Log line `Loading [Tame Fence <version>]` confirms it loaded.
 
 No client installation, no config required — the defaults are the intended behaviour.

@@ -11,11 +11,12 @@ behaviour, configuration, limits and build steps live in the README inside its d
 
 ## Installing
 
-These are source repositories — there are no compiled binaries in this tree.
+Prebuilt DLLs are attached to [Releases](https://github.com/TekWytch/valheim-mods/releases) —
+one release per mod, source included. The tree itself stays source-only.
 
 1. Install **BepInEx 5.4.x** (x64) into the game or server directory and run the game once, so
    BepInEx creates its folder structure.
-2. Build the plugin (below), or use a prebuilt release from the mod's page.
+2. Download the mod's DLL from Releases, or build it from source (below).
 3. Copy the DLL into `BepInEx/plugins/`.
 
 All three mods are server-side: on a dedicated server only the server needs them and clients
@@ -31,9 +32,9 @@ dotnet build TameFence/TameFence.csproj -c Release
 
 ## Repository policy
 
-- **Source only.** No game assemblies, no decompiled code, no binaries or build output, and
-  the tree is generated from an allowlist — it never shares history with my private
-  working tree, so nothing can leak through an old commit.
+- **Source only.** No game assemblies, no decompiled code and no build output in the tree, and
+  the tree is generated from an allowlist — it never shares history with my private working
+  tree, so nothing can leak through an old commit. Compiled DLLs live in Releases, not here.
 - **Documented.** Every mod ships a README with install steps, a config table, its known
   limits, and a licence.
 - **No personal data.** Internal hostnames, paths and notes are stripped automatically; the

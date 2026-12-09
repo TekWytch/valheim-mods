@@ -14,7 +14,8 @@ against the running game; end-to-end in-world hatch verification is still open.
 
 1. Install **BepInEx 5.4.x** (x64) on the machine that runs the world (for a dedicated server, the
    server directory).
-2. Drop `EggIncubator.dll` into `BepInEx/plugins/`.
+2. Download `EggIncubator.dll` from [Releases](https://github.com/TekWytch/valheim-mods/releases)
+   — or build it from source — and drop it into `BepInEx/plugins/`.
 3. Start the world. Log line `Loading [Egg Incubator <version>]` confirms it loaded.
 4. Build a sign reading `incubator` next to a chest and it starts working — no other setup.
 

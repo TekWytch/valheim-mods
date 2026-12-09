@@ -10,7 +10,8 @@ multitarget swing from N attacks in the same frame.
 
 1. Install **BepInEx 5.4.x** (x64) on the machine that runs the world (for a dedicated server, the
    server directory).
-2. Drop `ValheimCombatLog.dll` into `BepInEx/plugins/`.
+2. Download `ValheimCombatLog.dll` from [Releases](https://github.com/TekWytch/valheim-mods/releases)
+   — or build it from source — and drop it into `BepInEx/plugins/`.
 3. Start the world. Logs appear in `<Valheim>/CombatLog/` as they are written.
 
 No client installation. The plugin records the world it runs on; events that only exist on a
