@@ -1,0 +1,10 @@
+# Source-only repo: build output and binaries are never committed.
+bin/
+obj/
+game-libs/
+*.dll
+*.pdb
+*.user
+*.suo
+.DS_Store
+._*

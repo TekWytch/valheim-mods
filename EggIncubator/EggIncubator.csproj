@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>EggIncubator</AssemblyName>
+    <RootNamespace>EggIncubator</RootNamespace>
+    <LangVersion>9.0</LangVersion>
+    <Version>1.1.0</Version>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <DebugType>none</DebugType>
+    <!-- Reference assemblies for net472 come from NuGet so we don't need mono 4.7.2 locally -->
+  </PropertyGroup>
+
+  <PropertyGroup>
+        <ValheimLibs Condition="'$(ValheimLibs)'==''">$(MSBuildThisFileDirectory)../game-libs</ValheimLibs>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Game + BepInEx assemblies (never copied to output) -->
+    <Reference Include="$(ValheimLibs)/Assembly-CSharp.dll"><Private>false</Private></Reference>
+    <Reference Include="$(ValheimLibs)/assembly_valheim.dll"><Private>false</Private></Reference>
+    <!-- Cover.GetCoverForPoint lives HERE, not in assembly_valheim. Referenced by name so the
+         compiler binds it at build time: if the shipped game moves or renames it, this fails loudly
+         instead of throwing MissingMethodException on the live server. -->
+    <Reference Include="$(ValheimLibs)/assembly_utils.dll"><Private>false</Private></Reference>
+    <Reference Include="$(ValheimLibs)/BepInEx.dll"><Private>false</Private></Reference>
+    <Reference Include="$(ValheimLibs)/0Harmony.dll"><Private>false</Private></Reference>
+    <Reference Include="$(ValheimLibs)/UnityEngine.dll"><Private>false</Private></Reference>
+    <Reference Include="$(ValheimLibs)/UnityEngine.CoreModule.dll"><Private>false</Private></Reference>
+    <Reference Include="$(ValheimLibs)/UnityEngine.PhysicsModule.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+
+</Project>
