@@ -104,6 +104,12 @@ containing `Assembly-CSharp.dll`, `assembly_valheim.dll`, `assembly_utils.dll`, 
 dotnet build TameFence.csproj -c Release   # -> bin/Release/TameFence.dll
 ```
 
+## AI assistance
+
+I design and test these mods; much of the code and documentation is written by an AI agent
+(Sophia, a Hermes agent) working under my direction, and I review it before anything ships. If
+something here is wrong or unsafe, that is mine to answer for — not the tool's.
+
 ## Licence
 
 MIT — see [LICENSE](../LICENSE). No Valheim game files or decompiled code are redistributed here.

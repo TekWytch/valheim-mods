@@ -30,6 +30,13 @@ Each project targets .NET Framework 4.7.2 and references the game's own assembli
 dotnet build TameFence/TameFence.csproj -c Release
 ```
 
+## AI assistance
+
+I build these mods with an AI agent, Sophia (a Hermes agent), working under my direction: it
+writes much of the code and documentation, and I decide what the mods do, test them in game
+and review everything before release. If something here is wrong or unsafe, that is mine to
+answer for, not the tool's — [open an issue](https://github.com/TekWytch/valheim-mods/issues).
+
 ## Repository policy
 
 - **Source only.** No game assemblies, no decompiled code and no build output in the tree, and
@@ -39,6 +46,8 @@ dotnet build TameFence/TameFence.csproj -c Release
   limits, and a licence.
 - **No personal data.** Internal hostnames, paths and notes are stripped automatically; the
   export fails rather than publish them.
+- **Disclosed.** AI assistance is stated in every README, every release and every commit that
+  came out of it.
 
 ## Reporting a bug
 
