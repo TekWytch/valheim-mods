@@ -119,9 +119,10 @@ dotnet build EggIncubator.csproj -c Release   # -> bin/Release/EggIncubator.dll
 
 ## AI assistance
 
-I design and test these mods; much of the code and documentation is written by an AI agent
-(Sophia, a Hermes agent) working under my direction, and I review it before anything ships. If
-something here is wrong or unsafe, that is mine to answer for — not the tool's.
+I creative-direct these mods: the idea, the intended behaviour, testing it in game, and every
+decision to ship are mine. The code and documentation are written by an AI agent, Sophia (a Hermes
+agent), working to that direction. Anything wrong or unsafe here is mine to answer for, not the
+tool's.
 
 ## Licence
 

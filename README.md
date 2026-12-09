@@ -32,10 +32,10 @@ dotnet build TameFence/TameFence.csproj -c Release
 
 ## AI assistance
 
-I build these mods with an AI agent, Sophia (a Hermes agent), working under my direction: it
-writes much of the code and documentation, and I decide what the mods do, test them in game
-and review everything before release. If something here is wrong or unsafe, that is mine to
-answer for, not the tool's — [open an issue](https://github.com/TekWytch/valheim-mods/issues).
+I creative-direct these mods: the idea, the intended behaviour, the in-game testing and every
+decision to ship are mine. The code and documentation are written by an AI agent, Sophia (a
+Hermes agent), working to that direction. Bugs and bad judgement calls are mine to answer for,
+not the tool's — [open an issue](https://github.com/TekWytch/valheim-mods/issues).
 
 ## Repository policy
 
