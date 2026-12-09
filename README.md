@@ -1,12 +1,25 @@
 # valheim-mods
 
-Source for my Valheim mods. Each mod is a self-contained BepInEx plugin; see the README inside each directory for behaviour, configuration and caveats.
+Source for my Valheim mods — server-side BepInEx plugins. Each mod is self-contained;
+behaviour, configuration, limits and build steps live in the README inside its directory.
 
-| Mod | Version | Install | What it does |
+| Mod | Version | Runs on | What it does |
 |---|---|---|---|
 | [Tame Fence](TameFence) | 0.1.2 | server-side | Keeps tamed creatures inside a base's pen by rewriting wander and chase destinations to points inside the build area, a ward radius, or a sign-marked pen. Fixes the vanilla bug where a tame's wander centre is its own position. |
 | [Egg Incubator](EggIncubator) | 1.2.0 | server-side | Server-side hatchery: a sign containing 'incubator' pulls one egg at a time from a nearby chest and drops it as a real ChickenEgg, leaving hatching to vanilla EggGrow so times and heat/roof/cover rules are unchanged. |
 | [Valheim Combat Log](ValheimCombatLog) | 0.9.1 | server-side | Structured combat log that labels multi-strike animations and multitarget swings by timing, so a Fuling Berserker's three-slam rage reads as one attack instead of three unrelated hits. |
+
+## Installing
+
+These are source repositories — there are no compiled binaries in this tree.
+
+1. Install **BepInEx 5.4.x** (x64) into the game or server directory and run the game once, so
+   BepInEx creates its folder structure.
+2. Build the plugin (below), or use a prebuilt release from the mod's page.
+3. Copy the DLL into `BepInEx/plugins/`.
+
+All three mods are server-side: on a dedicated server only the server needs them and clients
+join unmodified; in a solo or host-and-play world the host's copy is the server.
 
 ## Building
 
@@ -15,6 +28,22 @@ Each project targets .NET Framework 4.7.2 and references the game's own assembli
 ```bash
 dotnet build TameFence/TameFence.csproj -c Release
 ```
+
+## Repository policy
+
+- **Source only.** No game assemblies, no decompiled code, no binaries or build output, and
+  the tree is generated from an allowlist — it never shares history with my private
+  working tree, so nothing can leak through an old commit.
+- **Documented.** Every mod ships a README with install steps, a config table, its known
+  limits, and a licence.
+- **No personal data.** Internal hostnames, paths and notes are stripped automatically; the
+  export fails rather than publish them.
+
+## Reporting a bug
+
+Open an issue with the mod version, your BepInEx version, and the relevant lines from
+`BepInEx/LogOutput.log`. For a behaviour problem, say whether it happens in singleplayer, as
+a client, or on a dedicated server — the answer changes which code path is running.
 
 ## Licence and game files
 

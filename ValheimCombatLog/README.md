@@ -6,6 +6,16 @@ multitarget swing from N attacks in the same frame.
 
 **Status: 0.9.1 — schema v3, server-side, logs the world it runs on.**
 
+## Install
+
+1. Install **BepInEx 5.4.x** (x64) on the machine that runs the world (for a dedicated server, the
+   server directory).
+2. Drop `ValheimCombatLog.dll` into `BepInEx/plugins/`.
+3. Start the world. Logs appear in `<Valheim>/CombatLog/` as they are written.
+
+No client installation. The plugin records the world it runs on; events that only exist on a
+remote client are not visible to it.
+
 ## Why timing, not damage
 
 The obvious discriminator does not work. The wiki lists the Berserker's rage and its regular
@@ -78,5 +88,14 @@ Fields that exist because a single number hides the cause:
 
 ## Build
 
-Targets .NET Framework 4.7.2. Put the game's assemblies in `../game-libs/` (or set `ValheimLibs`),
-then `dotnet build ValheimCombatLog.csproj -c Release`.
+Targets .NET Framework 4.7.2. Put the game's assemblies in `../game-libs/` (or set `ValheimLibs`
+to a folder containing `Assembly-CSharp.dll`, `assembly_valheim.dll`, `assembly_utils.dll`,
+`BepInEx.dll`, `0Harmony.dll` and the `UnityEngine.*` modules), then:
+
+```bash
+dotnet build ValheimCombatLog.csproj -c Release   # -> bin/Release/ValheimCombatLog.dll
+```
+
+## Licence
+
+MIT — see [LICENSE](../LICENSE). No Valheim game files or decompiled code are redistributed here.
